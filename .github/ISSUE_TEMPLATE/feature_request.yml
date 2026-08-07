@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest an addition to the Perl-SDL3 project
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. The SDL3 wrapper mirrors the C
+        API, so please check the [SDL3 Wiki](https://wiki.libsdl.org/SDL3/FrontPage)
+        to see whether the underlying SDL functionality already exists.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: Which repository is this for?
+      placeholder: e.g. SDL3.pm, demos
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature, import tag, function, type, or demo.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why is it useful?
+      description: What problem does it solve? Who would use it?
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Links to SDL wiki pages, related issues, or examples.
+    validations:
+      required: false

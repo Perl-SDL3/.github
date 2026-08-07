@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a bug in the Perl-SDL3 project
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report. Please search
+        existing issues first to avoid duplicates.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: Which repository is affected?
+      placeholder: e.g. SDL3.pm, Alien-SDL3.pm, demos
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: SDL3 and Alien::SDL3 versions (`perl -MSDL3 -E 'say $SDL3::VERSION'`)
+      placeholder: e.g. SDL3 v3.4.2 / Alien::SDL3 v3.4.2
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform / Perl
+      description: OS, perl version (`perl -v`), 32/64-bit
+      placeholder: e.g. MSWin32 x64, Perl v5.42.2 (Strawberry)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: A minimal, runnable script and the exact steps to reproduce.
+      render: perl
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Error output
+      description: Paste the full error/log output.
+      render: shell
+    validations:
+      required: false
