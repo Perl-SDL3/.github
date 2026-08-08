@@ -1,11 +1,20 @@
 # Perl-SDL3
 
-> Perl bindings for [SDL 3](https://www.libsdl.org/) - Simple DirectMedia Layer - the cross-platform development library that provides low level access to audio, keyboard, mouse, joystick, and graphics hardware.
-
-[![CPAN version](https://img.shields.io/cpan/v/SDL3)](https://metacpan.org/dist/SDL3)
-[![License: Artistic 2.0](https://img.shields.io/badge/license-Artistic%202.0-blue)](https://opensource.org/licenses/Artistic-2.0)
+Perl bindings for [SDL 3](https://www.libsdl.org/) - Simple DirectMedia Layer - the cross-platform development library that provides low level access to audio, keyboard, mouse, joystick, and graphics hardware.
 
 The Perl-SDL3 organization maintains a modern, pure-Perl FFI wrapper around SDL 3 built on [Affix](https://metacpan.org/pod/Affix), plus the `Alien::` distributions that build and install SDL and its satellite libraries for you.
+
+## Repositories
+
+| Repository | Description |
+|---|---|
+| [SDL3.pm](https://github.com/Perl-SDL3/SDL3.pm) | The wrapper itself bound through Affix [[CPAN](https://metacpan.org/dist/SDL3)] |
+| [Alien-SDL3.pm](https://github.com/Perl-SDL3/Alien-SDL3.pm) | Builds and installs SDL3 [[CPAN](https://metacpan.org/pod/Alien::SDL3)]|
+| [Alien-SDL3_image.pm](https://github.com/Perl-SDL3/Alien-SDL3_image.pm) | Builds and installs SDL3_image |
+| [Alien-SDL3_mixer.pm](https://github.com/Perl-SDL3/Alien-SDL3_mixer.pm) | Builds and installs SDL3_mixer |
+| [Alien-SDL3_ttf.pm](https://github.com/Perl-SDL3/Alien-SDL3_ttf.pm) | Builds and installs SDL3_ttf |
+| [Alien-SDL3_net.pm](https://github.com/Perl-SDL3/Alien-SDL3_net.pm) | Builds and installs SDL3_net |
+| [Alien-SDL3_rtf.pm](https://github.com/Perl-SDL3/Alien-SDL3_rtf.pm) | Builds and installs SDL3_rtf |
 
 ## Built with SDL3.pm
 
@@ -13,28 +22,20 @@ A few of the demos in the [`eg/` directory of SDL3.pm](https://github.com/Perl-S
 
 **[Synopsis](https://github.com/Perl-SDL3/SDL3.pm/blob/main/basics/synopsis.pl)** - the module's synopsis: a bouncing box driven by SDL3's callback-based `:main` app framework, in `basics/synopsis.pl`.
 
-![Bouncing box synopsis](https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/synopsis.gif)
+<p align="center">
+    <img src="https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/synopsis.gif" alt="Bouncing Box Demo from SDL3's Synopsis" />    
+</p>
 
 **[Tetris](https://github.com/Perl-SDL3/SDL3.pm/blob/main/games/tetris.pl)** - a complete tetromino game with next-piece preview, landing shadow, and scoring, in `games/tetris.pl`.
 
-![Tetris gameplay](https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/tetris.gif)
+<p align="center">
+    <img src="https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/tetris.gif" alt="Tetris - A True Classic" />    
+</p>
 
 **[Particle waterfall](https://github.com/Perl-SDL3/SDL3.pm/blob/main/basics/particle_waterfall.pl)** - 1,000 particles that flow between five overlapping windows, hopping from one to the next based on SDL3 window z-order, in `basics/particle_waterfall.pl`.
-
-![Particle waterfall](https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/particle_waterfall.gif)
-
-## Repositories
-
-| Repository | Description |
-|---|---|
-| [SDL3.pm](https://github.com/Perl-SDL3/SDL3.pm) | The wrapper itself bound through Affix ([CPAN](https://metacpan.org/dist/SDL3)). |
-| [Alien-SDL3.pm](https://github.com/Perl-SDL3/Alien-SDL3.pm) | Builds and installs SDL3. |
-| [Alien-SDL3_image.pm](https://github.com/Perl-SDL3/Alien-SDL3_image.pm) | Builds and installs SDL3_image. |
-| [Alien-SDL3_mixer.pm](https://github.com/Perl-SDL3/Alien-SDL3_mixer.pm) | Builds and installs SDL3_mixer. |
-| [Alien-SDL3_ttf.pm](https://github.com/Perl-SDL3/Alien-SDL3_ttf.pm) | Builds and installs SDL3_ttf. |
-| [Alien-SDL3_net.pm](https://github.com/Perl-SDL3/Alien-SDL3_net.pm) | Builds and installs SDL3_net. |
-| [Alien-SDL3_rtf.pm](https://github.com/Perl-SDL3/Alien-SDL3_rtf.pm) | Builds and installs SDL3_rtf. |
-
+<p align="center">
+    <img src="https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/particle_waterfall.gif" alt="Particle Waterfall!!!" />    
+</p>
 
 ## Getting started
 
