@@ -9,12 +9,7 @@ The Perl-SDL3 organization maintains a modern, pure-Perl FFI wrapper around SDL 
 | Repository | Description |
 |---|---|
 | [SDL3.pm](https://github.com/Perl-SDL3/SDL3.pm) | The wrapper itself bound through Affix [[CPAN](https://metacpan.org/dist/SDL3)] |
-| [Alien-SDL3.pm](https://github.com/Perl-SDL3/Alien-SDL3.pm) | Builds and installs SDL3 [[CPAN](https://metacpan.org/pod/Alien::SDL3)]|
-| [Alien-SDL3_image.pm](https://github.com/Perl-SDL3/Alien-SDL3_image.pm) | Builds and installs SDL3_image |
-| [Alien-SDL3_mixer.pm](https://github.com/Perl-SDL3/Alien-SDL3_mixer.pm) | Builds and installs SDL3_mixer |
-| [Alien-SDL3_ttf.pm](https://github.com/Perl-SDL3/Alien-SDL3_ttf.pm) | Builds and installs SDL3_ttf |
-| [Alien-SDL3_net.pm](https://github.com/Perl-SDL3/Alien-SDL3_net.pm) | Builds and installs SDL3_net |
-| [Alien-SDL3_rtf.pm](https://github.com/Perl-SDL3/Alien-SDL3_rtf.pm) | Builds and installs SDL3_rtf |
+| [Alien-SDL3.pm](https://github.com/Perl-SDL3/Alien-SDL3.pm) | Builds and installs [SDL3](https://github.com/libsdl-org/SDL), [SDL_image](https://github.com/libsdl-org/SDL_image), [SDL_mixer](https://github.com/libsdl-org/SDL_mixer), and [SDL_ttf](https://github.com/libsdl-org/SDL_ttf) [[CPAN](https://metacpan.org/pod/Alien::SDL3)]|
 
 ## Built with SDL3.pm
 
