@@ -15,19 +15,19 @@ The Perl-SDL3 organization maintains a modern, pure-Perl FFI wrapper around SDL 
 
 A few of the demos in the [`eg/` directory of SDL3.pm](https://github.com/Perl-SDL3/SDL3.pm), captured live:
 
-**[Synopsis](https://github.com/Perl-SDL3/SDL3.pm/blob/main/basics/synopsis.pl)** - the module's synopsis: a bouncing box driven by SDL3's callback-based `:main` app framework, in `basics/synopsis.pl`.
+**[Synopsis](https://github.com/Perl-SDL3/SDL3.pm/blob/main/eg/basics/synopsis.pl)** - the module's synopsis: a bouncing box driven by SDL3's callback-based `:main` app framework, in `basics/synopsis.pl`.
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/synopsis.gif" alt="Bouncing Box Demo from SDL3's Synopsis" />    
 </p>
 
-**[Tetris](https://github.com/Perl-SDL3/SDL3.pm/blob/main/games/tetris.pl)** - a complete tetromino game with next-piece preview, landing shadow, and scoring, in `games/tetris.pl`.
+**[Tetris](https://github.com/Perl-SDL3/SDL3.pm/blob/main/eg/games/tetris.pl)** - a complete tetromino game with next-piece preview, landing shadow, and scoring, in `games/tetris.pl`.
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/tetris.gif" alt="Tetris - A True Classic" />    
 </p>
 
-**[Particle waterfall](https://github.com/Perl-SDL3/SDL3.pm/blob/main/basics/particle_waterfall.pl)** - 1,000 particles that flow between five overlapping windows, hopping from one to the next based on SDL3 window z-order, in `basics/particle_waterfall.pl`.
+**[Particle waterfall](https://github.com/Perl-SDL3/SDL3.pm/blob/main/eg/basics/particle_waterfall.pl)** - 1,000 particles that flow between five overlapping windows, hopping from one to the next based on SDL3 window z-order, in `basics/particle_waterfall.pl`.
 <p align="center">
     <img src="https://raw.githubusercontent.com/Perl-SDL3/.github/refs/heads/main/screenshots/particle_waterfall.gif" alt="Particle Waterfall!!!" />    
 </p>
