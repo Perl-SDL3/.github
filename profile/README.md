@@ -1,3 +1,7 @@
+# 📢 __SDL3.pm has moved!__
+
+Find it, Raylib.pm, and more game related projects at [github.com/FakeGamerPerl](https://github.com/FakeGamerPerl)!
+
 # Perl-SDL3
 
 Perl bindings for [SDL 3](https://www.libsdl.org/) - Simple DirectMedia Layer - the cross-platform development library that provides low level access to audio, keyboard, mouse, joystick, and graphics hardware.
